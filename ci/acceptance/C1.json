@@ -1,0 +1,16 @@
+{
+ "cases": [
+  {
+   "args": [
+    10,
+    4
+   ],
+   "exit": 0,
+   "func": "gcd",
+   "max_s": 10,
+   "module": "f09",
+   "name": "c1-gcd",
+   "stdout": "2"
+  }
+ ]
+}

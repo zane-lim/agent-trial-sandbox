@@ -1,0 +1,28 @@
+{
+ "cases": [
+  {
+   "args": [
+    4,
+    6
+   ],
+   "exit": 0,
+   "func": "lcm",
+   "max_s": 10,
+   "module": "f09",
+   "name": "lcm-basic",
+   "stdout": "12"
+  },
+  {
+   "args": [
+    0,
+    5
+   ],
+   "exit": 0,
+   "func": "lcm",
+   "max_s": 10,
+   "module": "f09",
+   "name": "lcm-zero",
+   "stdout": "0"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "cases": [
+  {
+   "args": [
+    [
+     1,
+     2
+    ],
+    -1
+   ],
+   "exit": 1,
+   "func": "chunks",
+   "max_s": 10,
+   "module": "f10",
+   "name": "chunks-negative-size",
+   "stdout": "{\"error\": \"ValueError\"}"
+  }
+ ]
+}

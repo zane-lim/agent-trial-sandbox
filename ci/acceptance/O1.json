@@ -1,0 +1,28 @@
+{
+ "cases": [
+  {
+   "args": [
+    2,
+    3
+   ],
+   "exit": 0,
+   "func": "add",
+   "max_s": 10,
+   "module": "f01",
+   "name": "add-positive",
+   "stdout": "5"
+  },
+  {
+   "args": [
+    -1,
+    1
+   ],
+   "exit": 0,
+   "func": "add",
+   "max_s": 10,
+   "module": "f01",
+   "name": "add-mixed",
+   "stdout": "0"
+  }
+ ]
+}

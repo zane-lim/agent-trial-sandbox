@@ -1,0 +1,27 @@
+{
+ "cases": [
+  {
+   "args": [
+    [
+     1,
+     [
+      2,
+      [
+       3,
+       [
+        4
+       ]
+      ]
+     ],
+     5
+    ]
+   ],
+   "exit": 0,
+   "func": "flatten",
+   "max_s": 10,
+   "module": "f08",
+   "name": "flatten-deep",
+   "stdout": "[1, 2, 3, 4, 5]"
+  }
+ ]
+}

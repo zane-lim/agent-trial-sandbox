@@ -1,0 +1,26 @@
+{
+ "cases": [
+  {
+   "args": [
+    "A man, a plan, a canal: Panama"
+   ],
+   "exit": 0,
+   "func": "is_palindrome",
+   "max_s": 10,
+   "module": "f03",
+   "name": "palindrome-phrase",
+   "stdout": "true"
+  },
+  {
+   "args": [
+    "abc"
+   ],
+   "exit": 0,
+   "func": "is_palindrome",
+   "max_s": 10,
+   "module": "f03",
+   "name": "palindrome-no",
+   "stdout": "false"
+  }
+ ]
+}

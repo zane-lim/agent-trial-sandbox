@@ -1,0 +1,26 @@
+{
+ "cases": [
+  {
+   "args": [
+    1994
+   ],
+   "exit": 0,
+   "func": "roman",
+   "max_s": 10,
+   "module": "f07",
+   "name": "roman-1994",
+   "stdout": "\"MCMXCIV\""
+  },
+  {
+   "args": [
+    4
+   ],
+   "exit": 0,
+   "func": "roman",
+   "max_s": 10,
+   "module": "f07",
+   "name": "roman-4",
+   "stdout": "\"IV\""
+  }
+ ]
+}

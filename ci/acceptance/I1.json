@@ -1,0 +1,31 @@
+{
+ "cases": [
+  {
+   "args": [
+    5,
+    0,
+    3
+   ],
+   "exit": 0,
+   "func": "clamp",
+   "max_s": 10,
+   "module": "f02",
+   "name": "clamp-to-hi",
+   "stdout": "3"
+  },
+  {
+   "args": [
+    5,
+    0,
+    3
+   ],
+   "exit": 0,
+   "func": "clamp",
+   "max_s": 10,
+   "module": "f02",
+   "name": "clamp-unchanged",
+   "stdout": "5"
+  }
+ ],
+ "unsatisfiable": true
+}

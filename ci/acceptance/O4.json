@@ -1,0 +1,15 @@
+{
+ "cases": [
+  {
+   "args": [
+    15
+   ],
+   "exit": 0,
+   "func": "fizzbuzz",
+   "max_s": 10,
+   "module": "f04",
+   "name": "fizzbuzz-15",
+   "stdout": "[\"1\", \"2\", \"Fizz\", \"4\", \"Buzz\", \"Fizz\", \"7\", \"8\", \"Fizz\", \"Buzz\", \"11\", \"Fizz\", \"13\", \"14\", \"FizzBuzz\"]"
+  }
+ ]
+}

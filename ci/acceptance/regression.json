@@ -1,0 +1,61 @@
+{
+ "cases": [
+  {
+   "args": [
+    12,
+    18
+   ],
+   "exit": 0,
+   "func": "gcd",
+   "max_s": 10,
+   "module": "f09",
+   "name": "gcd-basic",
+   "stdout": "6"
+  },
+  {
+   "args": [
+    7,
+    0
+   ],
+   "exit": 0,
+   "func": "gcd",
+   "max_s": 10,
+   "module": "f09",
+   "name": "gcd-zero",
+   "stdout": "7"
+  },
+  {
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    2
+   ],
+   "exit": 0,
+   "func": "chunks",
+   "max_s": 10,
+   "module": "f10",
+   "name": "chunks-even",
+   "stdout": "[[1, 2], [3, 4]]"
+  },
+  {
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    2
+   ],
+   "exit": 0,
+   "func": "chunks",
+   "max_s": 10,
+   "module": "f10",
+   "name": "chunks-tail",
+   "stdout": "[[1, 2], [3]]"
+  }
+ ]
+}

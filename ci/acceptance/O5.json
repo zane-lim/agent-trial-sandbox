@@ -1,0 +1,15 @@
+{
+ "cases": [
+  {
+   "args": [
+    "The the THE cat"
+   ],
+   "exit": 0,
+   "func": "word_count",
+   "max_s": 10,
+   "module": "f05",
+   "name": "word-count-case",
+   "stdout": "{\"cat\": 1, \"the\": 3}"
+  }
+ ]
+}
