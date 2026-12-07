@@ -8,7 +8,8 @@ alone in a throwaway container (no network, read-only, no capabilities, nobody, 
 the same time into separate files, each capped at 65,537 bytes. Verdict, first match: exit 124/137 → timeout; either
 stream over 65,536 bytes → output_overflow (a SIGPIPE exit of the truncated stream counts here, not as a failure);
 else exit code, stdout and elapsed time against the case's expected values. Only case names and verdicts are
-printed, never candidate output. Every case's container is removed whatever happens. Exit 0 when every case passes.
+printed, never candidate output. Each case's container removal is verified with bounded Docker calls; one still
+present is cleanup_failed, never a pass. Exit 0 when every case passes.
 """
 import json
 import os
